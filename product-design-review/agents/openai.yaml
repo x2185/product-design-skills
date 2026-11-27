@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品改款与效果对比"
+  short_description: "一句话或一张图就能开始，做配色和特写对照、试造型或核对局部尺寸"
+  default_prompt: "用 $product-design-review 帮我看看手头的产品能做哪些对比，再告诉我这次需要补哪份材料或选哪个方向。"

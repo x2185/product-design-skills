@@ -1,0 +1,4 @@
+interface:
+  display_name: "KeyShot 产品渲染"
+  short_description: "用已有 KeyShot 工程出原款、试组合配色、看新角度或交付透明底图"
+  default_prompt: "用 $keyshot10-product-variants 帮我看看这个产品能怎么出图，再告诉我需要选哪个效果或补哪份工程。"
